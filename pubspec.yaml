@@ -1,0 +1,20 @@
+name: coursesy
+description: A new Flutter project.
+
+# نسخة SDK
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # مكتبة الأيقونات
+  lucide_icons: 0.257.0
+
+  # مكتبة أيقونات iOS
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
